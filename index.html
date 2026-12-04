@@ -350,6 +350,57 @@ main { flex: 1; padding: 22px 24px; max-width: 880px; overflow-y: auto; }
 /* ── STREAK ── */
 .streak-display { display: flex; align-items: center; gap: 10px; background: var(--green-bg); border-radius: 9px; padding: 9px 13px; margin-top: 10px; border: 1px solid var(--border-light); }
 .moon-phase-mini { font-size: 0.72rem; position: absolute; top: 3px; left: 4px; line-height: 1; pointer-events: none; }
+/* ── Four Rhythms ── */
+.el-bar { position: absolute; left: 5px; right: 14px; bottom: 3px; height: 3px; border-radius: 2px; opacity: 0.85; pointer-events: none; }
+.cal-day.today-cell .el-bar { opacity: 1; box-shadow: 0 0 0 1px rgba(255,255,255,0.8); }
+.rhythm-legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 0.66rem; color: var(--text-light); margin: 8px 2px 4px; }
+.rhythm-legend i { display: inline-block; width: 14px; height: 4px; border-radius: 2px; margin-right: 5px; vertical-align: middle; }
+.rhythm-legend .rl-note { font-style: italic; }
+.rhythm-card { background: color-mix(in srgb, var(--rc) 8%, var(--card)); border-left: 3px solid var(--rc); border-radius: 9px; padding: 11px 14px; margin-bottom: 10px; font-size: 0.78rem; color: var(--text-dim); line-height: 1.6; }
+.rhythm-kicker { font-size: 0.62rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--rc); font-weight: 600; margin-bottom: 3px; }
+.rhythm-kicker span { opacity: 0.7; font-weight: 400; letter-spacing: 0.06em; text-transform: none; font-style: italic; margin-left: 4px; }
+.rhythm-title { font-family: 'Cormorant Garamond', serif; font-size: 1rem; color: var(--text); margin-bottom: 4px; line-height: 1.35; }
+.rhythm-line strong { color: var(--text); }
+.rhythm-do { margin: 6px 0 4px; padding-left: 18px; }
+.rhythm-do li { margin-bottom: 1px; }
+.rhythm-skip { font-size: 0.72rem; font-style: italic; color: var(--text-light); }
+.rhythm-foot { font-size: 0.68rem; color: var(--text-light); margin-top: 6px; padding-top: 6px; border-top: 1px solid var(--border-light); }
+.season-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px; margin: 10px 0 8px; }
+.season-seg { background: color-mix(in srgb, var(--rc) 9%, var(--card)); border-top: 3px solid var(--rc); border-radius: 9px; padding: 9px 12px; }
+.season-dates { font-size: 0.64rem; color: var(--text-light); letter-spacing: 0.06em; }
+.season-name { font-family: 'Cormorant Garamond', serif; font-size: 1rem; color: var(--rc); font-weight: 600; }
+.season-line { font-size: 0.74rem; color: var(--text-dim); line-height: 1.55; }
+.num-strip { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 0.7rem; color: var(--text-dim); margin: 0 2px 14px; }
+.num-strip strong { color: var(--green); }
+.num-strip .lp { color: var(--gold); font-weight: 600; }
+.year-rhythm { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; margin: 10px 0 16px; }
+.year-rhythm .season-seg.now { box-shadow: 0 0 0 2px var(--rc); }
+.week-windows { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; margin: 10px 0 16px; }
+.ww-day { border-radius: 8px; padding: 7px 4px; text-align: center; background: color-mix(in srgb, var(--rc) 12%, var(--card)); border-bottom: 3px solid var(--rc); font-size: 0.64rem; color: var(--text-dim); cursor: pointer; }
+.ww-day b { display: block; font-size: 0.74rem; color: var(--text); font-family: 'Cormorant Garamond', serif; }
+.ww-day .ww-el { color: var(--rc); font-weight: 600; }
+.plan-note { background: var(--green-bg); border-left: 3px solid var(--green); border-radius: 9px; padding: 11px 14px; margin-bottom: 10px; font-size: 0.78rem; color: var(--text-dim); line-height: 1.6; }
+.plan-note .pn-kicker { font-size: 0.62rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--green); font-weight: 600; margin-bottom: 3px; }
+.plan-note .pn-title { font-family: 'Cormorant Garamond', serif; font-size: 1rem; color: var(--text); margin-bottom: 3px; }
+.plan-note ul { margin: 5px 0 0; padding-left: 18px; }
+.aspect-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px; margin: 10px 0 16px; }
+.aspect-card { background: var(--card); border: 1px solid var(--border-light); border-radius: 10px; padding: 12px 14px; font-size: 0.78rem; color: var(--text-dim); line-height: 1.6; }
+.aspect-card h5 { font-family: 'Cormorant Garamond', serif; font-size: 1.02rem; color: var(--text); margin: 0 0 2px; font-weight: 600; }
+.aspect-card .ac-where { font-size: 0.66rem; color: var(--text-light); margin-bottom: 6px; }
+.aspect-card .ac-how { margin-top: 7px; padding-left: 9px; border-left: 2px solid var(--green); color: var(--text); font-size: 0.76rem; }
+.aspect-card.edge .ac-how { border-left-color: var(--gold); }
+.winter-plan { position: relative; margin: 10px 0 16px; padding-left: 18px; border-left: 2px solid var(--border); }
+.wp-phase { position: relative; margin-bottom: 14px; }
+.wp-phase::before { content: ''; position: absolute; left: -24px; top: 5px; width: 10px; height: 10px; border-radius: 50%; background: var(--rc, var(--green)); }
+.wp-phase.now::before { box-shadow: 0 0 0 4px color-mix(in srgb, var(--rc, var(--green)) 25%, transparent); }
+.wp-dates { font-size: 0.64rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-light); }
+.wp-name { font-family: 'Cormorant Garamond', serif; font-size: 1.05rem; color: var(--text); font-weight: 600; }
+.wp-body { font-size: 0.78rem; color: var(--text-dim); line-height: 1.6; }
+.wp-body ul { margin: 4px 0 0; padding-left: 18px; }
+@media (max-width: 680px) {
+  .week-windows { grid-template-columns: repeat(4, 1fr); }
+  .el-bar { left: 3px; right: 11px; bottom: 2px; }
+}
 .moon-info-block { background: linear-gradient(135deg, #1a2a3a, #2a3a5a); border-radius: 10px; padding: 11px 14px; margin: 12px 0; color: #e8f0ff; }
 .moon-info-phase { font-family: 'Cormorant Garamond', serif; font-size: 1.05rem; margin-bottom: 4px; color: #b8d0f8; }
 .moon-info-sign { font-size: 0.7rem; color: #8aa8d8; margin-bottom: 5px; letter-spacing: 0.05em; }
@@ -1764,6 +1815,8 @@ function getDayTodos(ds) {
     if(ev.type==='eclipse-lunar') todos[3]='Lunar eclipse: name one thing you are consciously releasing tonight';
     if(ev.type==='birthday') todos[3]='Birthday ritual: write a letter to yourself from the woman you are becoming';
   }
+  const rw = (typeof EPHEMERIS!=='undefined') ? rhythmFor(ds,'moon') : null;
+  if(rw) todos.push(rw.r.todo);
   return todos;
 }
 // ── MOON PHASE SYSTEM ────────────────────────────────────────────────────────
@@ -2269,6 +2322,216 @@ function watchNakLinks(){
       .observe(el,{childList:true,subtree:true,characterData:true});
   });
 }
+// ═══════════════════════════════════════════════════════════════════════════
+// FOUR RHYTHMS — the elemental house trigons (Purusharthas)
+// Fire = Dharma (1·5·9) · Earth = Artha (2·6·10) · Air = Kama (3·7·11) · Water = Moksha (4·8·12)
+// Daily window = the Moon's whole-sign house · Season = the Sun's whole-sign house
+// ═══════════════════════════════════════════════════════════════════════════
+const RHYTHMS = {
+  Fire:  { key:'fire',  houses:[1,5,9],  aim:'Dharma', color:'#d9603b', verb:'Ignite',
+           theme:'go-time: attracting, taking action, calling in luck and opportunity',
+           todo:'Fire window: make one bold, visible move (post your face, pitch, ask, launch)',
+           do:['Pitch, post, launch, ask for the thing','Show your face and voice','Start something you\'ve been sitting on'],
+           skip:'overthinking it. Fire rewards the first move, not the perfect one.' },
+  Earth: { key:'earth', houses:[2,6,10], aim:'Artha',  color:'#8a7a2e', verb:'Build',
+           theme:'systems, foundations, money, investments and structures',
+           todo:'Earth window: tighten one system (prices, invoices, a workflow, your routine)',
+           do:['Set or raise prices, send invoices','Build systems, SOPs and routines','Make a concrete career or money move'],
+           skip:'starting brand-new things. Earth is for making what exists solid.' },
+  Air:   { key:'air',   houses:[3,7,11], aim:'Kama',   color:'#3da8c8', verb:'Connect',
+           theme:'community, collaboration, networking, emails, messaging, events and teaching',
+           todo:'Air window: send the DMs and emails, follow up with one person, plan a collab',
+           do:['Send emails, DMs and follow-ups','Collaborate, network, show up to events','Teach what you know'],
+           skip:'working in isolation. Air multiplies through other people.' },
+  Water: { key:'water', houses:[4,8,12], aim:'Moksha', color:'#6a63b0', verb:'Receive',
+           theme:'resting, receiving, magic, dreams, intuition, releasing, and expanding your capacity to receive more',
+           todo:'Water window: rest on purpose, journal, release one thing, let something come to you',
+           do:['Rest and refill without guilt','Journal, dream, follow intuition','Release what\'s finished, receive what\'s arriving'],
+           skip:'forcing outcomes. Water windows plant what the next Fire window harvests.' }
+};
+const HOUSE_RHYTHM = {
+  1:{ el:'Fire',  label:'1st house · Capricorn · your Rising', line:'Your own sign. Be seen as yourself: post your face, pitch you, start the thing.' },
+  2:{ el:'Earth', label:'2nd house · Aquarius · money + voice', line:'Prices, invoices, savings, and saying your value out loud without shrinking it.' },
+  3:{ el:'Air',   label:'3rd house · Pisces · messaging', line:'Write, film, email, DM. Content and short-form messaging flow easiest now.' },
+  4:{ el:'Water', label:'4th house · Aries · home + roots', line:'Home, family, nesting, rest. Refill before the next push.' },
+  5:{ el:'Fire',  label:'5th house · Taurus · your stellium', line:'Moon, Jupiter and Saturn live here. Create, play, launch the creative thing.' },
+  6:{ el:'Earth', label:'6th house · Gemini · Rahu\'s house', line:'Routines, health, admin, systems. Your North Node grows through the daily habit.' },
+  7:{ el:'Air',   label:'7th house · Cancer · partners + clients', line:'Collabs, client calls, one-on-one conversations, proposals.' },
+  8:{ el:'Water', label:'8th house · Leo · your natal Mars', line:'Deep work, research, shared money, and quietly letting old versions go.' },
+  9:{ el:'Fire',  label:'9th house · Virgo · teach + publish', line:'Teach, publish, travel, learn. Your frameworks (The Spiral) want an audience.' },
+  10:{ el:'Earth',label:'10th house · Libra · your Sun + Mercury', line:'Career moves, visible work, reputation. Make the professional ask.' },
+  11:{ el:'Air',  label:'11th house · Scorpio · your natal Venus', line:'Community, networking, income through people you stay loyal to.' },
+  12:{ el:'Water',label:'12th house · Sagittarius · Ketu\'s house', line:'Retreat, dreams, intuition, endings. Travel and solitude restore you.' }
+};
+function rhythmFor(ds, body){
+  const day = EPHEMERIS.daily[ds];
+  if(!day || !day[body]) return null;
+  const h = day[body].house, hr = HOUSE_RHYTHM[h];
+  return Object.assign({ house:h, sign:day[body].sign, element:hr.el }, hr, { r:RHYTHMS[hr.el] });
+}
+// last date (inclusive) the same element continues, scanning forward
+function rhythmRunEnd(ds, body){
+  const start = rhythmFor(ds, body); if(!start) return null;
+  let cur = ds, end = ds;
+  for(let i=0;i<120;i++){
+    cur = dateShift(cur,1);
+    const r = rhythmFor(cur, body);
+    if(!r || r.element!==start.element) break;
+    end = cur;
+  }
+  return end;
+}
+// the Sun's elemental seasons as [{start,end,house,element}] across the ephemeris
+function sunSeasons(){
+  if(sunSeasons._c) return sunSeasons._c;
+  const keys = Object.keys(EPHEMERIS.daily).sort(), out = [];
+  for(const k of keys){
+    const h = EPHEMERIS.daily[k].sun.house;
+    const last = out[out.length-1];
+    if(last && last.house===h) last.end = k;
+    else out.push({ start:k, end:k, house:h, element:HOUSE_RHYTHM[h].el, sign:EPHEMERIS.daily[k].sun.sign });
+  }
+  return (sunSeasons._c = out);
+}
+function fmtMD(ds){ return new Date(ds+'T12:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric'}); }
+function fmtDowMD(ds){ return new Date(ds+'T12:00:00').toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'}); }
+
+// Numerology — Life Path 11 (Oct 17 2000 → 1+0+1+7+2+0+0+0 = 11)
+function digitSum(n){ return String(n).split('').reduce((a,b)=>a+ +b,0); }
+function reduceNum(n){ while(n>9) n = digitSum(n); return n; }
+function personalYear(y){ return reduceNum(1+0+1+7+digitSum(y)); }
+function personalMonth(y,m){ return reduceNum(personalYear(y)+m); }
+const NUM_MEANING = {
+  1:{ name:'Seed', line:'begin, initiate, choose yourself' },
+  2:{ name:'Partnership', line:'patience, collaboration, let things grow' },
+  3:{ name:'Expression', line:'create, speak, be social and seen' },
+  4:{ name:'Foundation', line:'structure, discipline, build the base' },
+  5:{ name:'Change', line:'movement, freedom, say yes to the new' },
+  6:{ name:'Care', line:'home, responsibility, love, service' },
+  7:{ name:'Inner Work', line:'study, solitude, trust your intuition' },
+  8:{ name:'Power', line:'money, leadership, claim your value' },
+  9:{ name:'Completion', line:'release, finish, clear space for the next cycle' }
+};
+
+// ── Winter 2026–27 plan: dated action notes + ranges (Vedic houses, computed dates) ──
+const PLAN_NOTES = {
+  '2026-12-06':{ title:'Rahu enters your 1st house', body:'The North Node moves onto your Rising sign for about 18 months. Life keeps pushing you toward independence, originality and putting yourself first. If something feels newly, urgently yours, that\'s Rahu talking.', list:['Write down the version of you that you\'re growing into','Notice which "shoulds" no longer fit'] },
+  '2026-12-13':{ title:'Jupiter turns retrograde in your 8th', body:'Jupiter reviews until Apr 13. This is a cue to look at every deal, commission split and shared-money arrangement and ask whether it\'s fair to you.', list:['List each client or partner deal and what you actually earn from it','Flag anything you agreed to out of people-pleasing (Venus opposite Saturn)'] },
+  '2026-12-16':{ title:'Water season begins · Sun in your 12th', body:'Rest, release 2026, and dream quietly until Jan 14. This is the end of your Personal Year 1, the seed year. Choose the 2 or 3 seeds that actually have life in them and park the rest.', list:['Make a "later" list for every project you\'re setting down','Rest without guilt. Water windows plant the next Fire window'] },
+  '2027-01-01':{ title:'Personal Year 2 begins', body:'2027 is a 2 year: partnership, patience, letting things grow. With your Life Path 11 carrying the 2\'s lessons, this is the year collaboration does more for you than going solo.', list:['Name one person you want to build something with this year'] },
+  '2027-01-10':{ title:'Mars retrograde begins · Mercury crosses your Rising', body:'Mars rules your 4th and 11th and slows down until Apr 1. Refine instead of recruit: polish offers and systems, deepen the clients you have. At the same time Mercury moves over your Rising sign (until Jan 28), which makes this a strong stretch for filming, writing and finding your voice.', list:['No new partnerships or big client sign-ups until April','Batch-film content about your story and The Spiral'] },
+  '2027-01-15':{ title:'Fire season · your personal new year', body:'The Sun enters your 1st house, your own sign, until Feb 12. This is your strongest launch window of the year and it holds the Feb 6 eclipse. Show your face, post your voice, reveal what you\'ve been building.', list:['Plan your reveal for the week of Feb 6','Post your face and voice at least 3 times a week'] },
+  '2027-02-06':{ title:'Your reveal · solar eclipse in your 1st house', body:'The eclipse lands on your Rising sign. Eclipses open new chapters, and this one is about identity and your brand. It\'s the strongest moment in the next six months to unveil The Spiral, a rebrand or the next version of you.', list:['Announce it, even imperfectly. The Fool doesn\'t wait to feel ready','Write one identity intention: who are you becoming?'] },
+  '2027-02-09':{ title:'Mercury retrograde in your 2nd (money)', body:'Until Mar 3 Mercury reviews your money house. Double-check contracts, pricing and invoices, and wait until March to sign anything new if you can.', list:['Re-read every agreement before signing','Fix pricing pages and invoice templates now, launch the new prices in March'] },
+  '2027-02-13':{ title:'Earth season · Sun in your 2nd', body:'Until Mar 14: prices, money systems and offers. Saturn\'s lesson for you is rules instead of feelings around money.', list:['Write your rates down and stop quoting on the spot','Take a deposit before starting any new work'] },
+  '2027-02-20':{ title:'Lunar eclipse in your 8th', body:'Two weeks after your reveal, something in shared money, a deep commitment or a client arrangement reaches a turning point or completes. Let it.', list:['Name one thing you are consciously releasing tonight'] },
+  '2027-02-24':{ title:'Venus enters your 1st house', body:'Until Mar 22 Venus sits on your Rising sign. You\'re extra magnetic, so it\'s a great follow-through to the eclipse reveal. Post your face.', list:['Refresh your profile photo and bio'] },
+  '2027-03-03':{ title:'Mercury goes direct', body:'The money review is done. Sign what you\'ve vetted and launch the new prices.', list:['Send the proposals you held during the retrograde'] },
+  '2027-04-01':{ title:'Mars goes direct in your 7th', body:'What you refined all winter now moves with momentum. Partnerships and new clients open back up, with Jupiter following direct Apr 13.', list:['Pitch the collab you lined up in March','Say yes to the clients who fit your new rates'] }
+};
+const PLAN_RANGES = [
+  { start:'2027-01-10', end:'2027-04-01', title:'Mars retrograde', line:'Refine, don\'t recruit. Polish offers and deepen existing clients until Apr 1.' },
+  { start:'2027-02-09', end:'2027-03-03', title:'Mercury retrograde in your money house', line:'Double-check contracts, pricing and invoices. Sign in March.' },
+  { start:'2027-01-15', end:'2027-02-12', title:'Fire season launch window', line:'Your strongest launch stretch of the year. The Feb 6 eclipse is the reveal.' }
+];
+function planNoteHTML(ds){
+  const n = PLAN_NOTES[ds];
+  const ranges = PLAN_RANGES.filter(r=>ds>=r.start && ds<=r.end && !(n && r.start===ds));
+  if(!n && !ranges.length) return '';
+  return `<div class="plan-note">
+    <div class="pn-kicker">Your plan</div>
+    ${n?`<div class="pn-title">${n.title}</div><div>${n.body}</div>${n.list?`<ul>${n.list.map(x=>`<li>${x}</li>`).join('')}</ul>`:''}`:''}
+    ${ranges.map(r=>`<div style="margin-top:${n?8:2}px;font-size:0.74rem"><strong style="color:var(--green)">${r.title}:</strong> ${r.line}</div>`).join('')}
+  </div>`;
+}
+
+// ── Living Chart sections ──
+function livingRhythmsHTML(){
+  const days = Array.from({length:7},(_,i)=>dateShift(todayStr,i));
+  const week = days.map(ds=>{ const r=rhythmFor(ds,'moon'); if(!r) return '';
+    return `<div class="ww-day" style="--rc:${r.r.color}" onclick="openDayModal('${ds}')"><b>${new Date(ds+'T12:00:00').toLocaleDateString('en-US',{weekday:'short'})} ${+ds.slice(8)}</b><span class="ww-el">${r.element}</span><br>${r.r.verb}</div>`; }).join('');
+  const seasons = sunSeasons().filter(s=>s.end>=todayStr).map(s=>{
+    const r=RHYTHMS[s.element], now = s.start<=todayStr && todayStr<=s.end;
+    return `<div class="season-seg${now?' now':''}" style="--rc:${r.color}"><div class="season-dates">${fmtMD(s.start<todayStr?todayStr:s.start)} – ${fmtMD(s.end)}${now?' · now':''}</div><div class="season-name">${s.element} · ${r.verb}</div><div class="season-line">Sun in your ${ordN(s.house)} (${s.sign})</div></div>`; }).join('');
+  return `
+    <div class="section-heading" style="font-size:1.2rem;">Your Four Rhythms</div>
+    <p style="font-size:0.8rem;color:var(--text-dim);line-height:1.85;margin-bottom:10px;">Your 12 houses fall into four elemental groups, the same groups Jyotish calls the four aims of life. As the Moon and Sun move through your chart, each group opens a different kind of window. One ritual on a random day does little. The right action each time its window returns compounds, which means more done with less burnout.</p>
+    <div class="aspect-grid">${Object.entries(RHYTHMS).map(([k,r])=>`<div class="aspect-card" style="border-top:3px solid ${r.color}"><h5 style="color:${r.color}">${k} · ${r.aim}</h5><div class="ac-where">Houses ${r.houses.join(', ')} · ${r.verb}</div>${r.theme.charAt(0).toUpperCase()+r.theme.slice(1)}.</div>`).join('')}</div>
+    <div class="tc-label">The Moon's windows this week <span>tap a day</span></div>
+    <div class="week-windows">${week}</div>
+    <p style="font-size:0.76rem;color:var(--text-light);line-height:1.7;margin-bottom:6px;">The Moon changes window every 2–3 days, so it sets your weekly to-do rhythm. The Sun spends about a month in each house, so it sets the theme of each season.</p>
+    <div class="tc-label">Your year in seasons</div>
+    <div class="year-rhythm">${seasons}</div>`;
+}
+function chartGuideHTML(){
+  const ac = (cls,t,where,body,how)=>`<div class="aspect-card ${cls}"><h5>${t}</h5><div class="ac-where">${where}</div>${body}<div class="ac-how">${how}</div></div>`;
+  const py = personalYear(today.getFullYear());
+  return `
+    <div class="section-heading" style="font-size:1.2rem;">Your Chart, Put Together</div>
+    <p style="font-size:0.8rem;color:var(--text-dim);line-height:1.85;margin-bottom:10px;">Aspects are measured in degrees, so they're identical in Vedic and Western astrology. Uranus and Neptune aren't classical Jyotish planets, but both sit in your 1st house in Capricorn, on your Rising sign. That's why "the original in the room" runs through everything below.</p>
+    <div class="tc-label">Your gifts</div>
+    <div class="aspect-grid">
+      ${ac('','Sun trine Moon','Sun in Libra, 10th · Moon in Taurus, 5th · orb 2°','What you want and what you need mostly agree. You\'re likeable, persuasive and a natural go-between.','Use it: sales, mediation, bringing people together.')}
+      ${ac('','Sun and Moon trine Uranus','Uranus in Capricorn, your 1st house','You\'re comfortable being the unusual one. Your originality is part of your appeal, not a liability.','Use it: say the unexpected thing in your content.')}
+      ${ac('','Jupiter trine Uranus and Neptune','Jupiter in Taurus, 5th · Uranus and Neptune in your 1st','A visionary drawn to people, culture, myth and meaning. Rigid rules feel like a cage, and you\'re drawn to the Fool: beginner\'s mind, play, learning by doing.','Use it: write your own rules. Let yourself be imperfect and unscripted on camera.')}
+      ${ac('','Mercury sextile Mars','Mercury in Libra, 10th · Mars in Leo, 8th','You find the right words fast and can rally people. A sales and leadership aspect.','Use it: write and speak for money (copy, sales, content, teaching).')}
+    </div>
+    <div class="tc-label">Your growth edges</div>
+    <div class="aspect-grid">
+      ${ac('edge','Venus opposite Saturn · your tightest aspect','Venus in Scorpio, 11th ↔ Saturn in Taurus, 5th · orb 1.6°','You tend to meet everyone\'s expectations and quietly underrate yourself, especially around pricing, love and asking for what you want. Venus rules your 5th and 10th, so this touches both creativity and career.','Work with it: decide prices in advance and say them without explaining. Take deposits. Keep a proof file of wins. Ask for one thing a week.')}
+      ${ac('edge','Mars square Jupiter','Mars in Leo, 8th · Jupiter in Taurus, 5th','Huge energy and enthusiasm. You say yes to everything and can overcommit or take on more risk than you\'ve thought through.','Work with it: finish before you start. One or two main projects per season, the rest parked.')}
+      ${ac('edge','Mercury square Uranus','Mercury in Libra, 10th · Uranus in your 1st · orb 1.2°','Fast, original ideas that can jar people or leave them feeling unheard, even when you\'re listening.','Work with it: receive, reflect, then respond. Ask two questions before you pitch.')}
+      ${ac('edge','Mars in Leo, 8th house','Your natal Mars','Your power works beneath the surface: research, depth, transformation. Aimed at people, it can turn into intensity or needing control over shared plans and money.','Work with it: give it a paid job (editing, audits, systems). Before giving feedback, ask "do you want input or support?" Call it done at 85%.')}
+    </div>
+    <div class="astro-maddie" style="margin-bottom:12px;"><strong>✦ Your mantra:</strong> "Here is what I'm hearing." Receive fully, reflect it back, then respond.</div>
+    <div class="astro-maddie" style="margin-bottom:12px;"><strong>✦ Your elements:</strong> Earth leads your Vedic chart (Capricorn Rising plus Moon, Jupiter and Saturn in Taurus), so you're built to make ideas real and lasting. Air comes through your Libra Sun and Mercury in your career house: you're paid to communicate. Western apps that read the tropical zodiac will tell you Air is strongest. Both are true in their own system, and this planner uses the sidereal one.</div>
+    <div class="astro-maddie" style="margin-bottom:16px;"><strong>✦ Life Path 11, the intuitive messenger:</strong> a Master Number. You channel ideas that inspire people. The shadow is nervous energy and scattered starts. An 11 carries the 2's lessons too: partnership, diplomacy, patience. You're in <strong>Personal Year ${py}</strong> (${NUM_MEANING[py].name}: ${NUM_MEANING[py].line})${py===1?', and Personal Year 2 begins Jan 1':''}. Each month page shows its Personal Month.</div>`;
+}
+function winterPlanHTML(){
+  const phases = [
+    { s:'2026-12-04', e:'2026-12-15', el:'Air', name:'Gather and connect', items:['Outreach, DMs, follow-ups. Line up 2027 collaborators','Venus with your Sun and Mercury in the 10th: pitch while you\'re magnetic','Dec 6 Rahu enters your 1st · Dec 9 New Moon in your 11th'] },
+    { s:'2026-12-16', e:'2027-01-14', el:'Water', name:'Rest and choose your seeds', items:['Close Personal Year 1: keep 2 or 3 projects, park the rest','Jupiter retrograde (Dec 13): review every deal for fairness','Jan 10 Mars turns retrograde: refine, don\'t recruit'] },
+    { s:'2027-01-15', e:'2027-02-12', el:'Fire', name:'The reveal', items:['Your personal new year: Sun on your Rising','Mercury on your Rising until Jan 28: film and write','Feb 6 solar eclipse in your 1st: unveil The Spiral or your new direction'] },
+    { s:'2027-02-13', e:'2027-03-14', el:'Earth', name:'Money rules', items:['Mercury retrograde in your money house until Mar 3: check contracts and pricing','Feb 20 lunar eclipse in your 8th: something completes','Venus on your Rising Feb 24: follow up the reveal. Mar 3: sign and launch new prices'] },
+    { s:'2027-03-15', e:'2027-04-13', el:'Air', name:'Back online', items:['Line up collaborators while Mars finishes its retrograde','Apr 1 Mars direct in your 7th: partnerships open up','Apr 13 Jupiter direct: everything moves forward'] }
+  ];
+  return `
+    <div class="section-heading" style="font-size:1.2rem;">Your Winter Plan</div>
+    <p style="font-size:0.8rem;color:var(--text-dim);line-height:1.85;margin-bottom:6px;">Network in December, rest and refine over the holidays, reveal in February, build in March, and move forward in April. Each date also appears on its day in the calendar.</p>
+    <div class="winter-plan">${phases.map(p=>{ const r=RHYTHMS[p.el], now=p.s<=todayStr&&todayStr<=p.e;
+      return `<div class="wp-phase${now?' now':''}" style="--rc:${r.color}"><div class="wp-dates">${fmtMD(p.s)} – ${fmtMD(p.e)} · ${p.el} season${now?' · you are here':''}</div><div class="wp-name">${p.name}</div><div class="wp-body"><ul>${p.items.map(x=>`<li>${x}</li>`).join('')}</ul></div></div>`; }).join('')}</div>`;
+}
+
+function rhythmCardHTML(ds, compact){
+  const m = rhythmFor(ds,'moon'); if(!m) return '';
+  const s = rhythmFor(ds,'sun');
+  const until = rhythmRunEnd(ds,'moon');
+  const sameDay = until===ds;
+  return `<div class="rhythm-card" style="--rc:${m.r.color}">
+    <div class="rhythm-kicker">Today's window · ${m.element} <span>${m.r.aim}</span></div>
+    <div class="rhythm-title">${m.r.verb}: ${m.r.theme}</div>
+    <div class="rhythm-line"><strong>Moon in your ${m.label}.</strong> ${m.line}</div>
+    ${compact?'':`<ul class="rhythm-do">${m.r.do.map(x=>`<li>${x}</li>`).join('')}</ul>
+    <div class="rhythm-skip">Skip: ${m.r.skip}</div>`}
+    <div class="rhythm-foot">${sameDay?'Shifts tomorrow':`${m.element} window runs through ${fmtDowMD(until)}`}${s?` · Season: <strong style="color:${s.r.color}">${s.element}</strong> (Sun in your ${ordN(s.house)})`:''}</div>
+  </div>`;
+}
+function rhythmLegendHTML(){
+  return `<div class="rhythm-legend">${Object.entries(RHYTHMS).map(([k,r])=>`<span><i style="background:${r.color}"></i>${k} · ${r.verb.toLowerCase()}</span>`).join('')}<span class="rl-note">bar = the Moon's window that day</span></div>`;
+}
+function monthSeasonHTML(monthId){
+  const [y,mo] = monthId.split('-').map(Number);
+  const first = `${monthId}-01`, last = `${monthId}-${String(new Date(y,mo,0).getDate()).padStart(2,'0')}`;
+  const segs = sunSeasons().filter(s=>s.end>=first && s.start<=last);
+  const pm = personalMonth(y,mo), py = personalYear(y);
+  const segHTML = segs.map(s=>{
+    const r = RHYTHMS[s.element], a = s.start<first?first:s.start, b = s.end>last?last:s.end;
+    return `<div class="season-seg" style="--rc:${r.color}"><div class="season-dates">${fmtMD(a)} – ${fmtMD(b)}</div><div class="season-name">${s.element} season · ${r.aim}</div><div class="season-line">Sun in your ${HOUSE_RHYTHM[s.house].label}. ${r.verb}: ${r.theme}.</div></div>`;
+  }).join('');
+  return `<div class="season-strip">${segHTML}</div>
+  <div class="num-strip"><span><strong>Personal Year ${py}</strong> · ${NUM_MEANING[py].name}</span><span><strong>Personal Month ${pm}</strong> · ${NUM_MEANING[pm].name}: ${NUM_MEANING[pm].line}</span><span class="lp">Life Path 11</span></div>`;
+}
+
 function buildTodayCard() {
   const card = document.getElementById('todayCard');
   const pd = planetDayFor(todayStr);
@@ -2287,6 +2550,8 @@ function buildTodayCard() {
     ${(()=>{const pr=plainDailyReading(todayStr); if(!pr) return ''; return renderMoonTeaserHTML(pr,'todayDeeperToggle');})()}
     ${guide ? `<div style="background:var(--gold-bg);border-radius:9px;padding:11px 14px;margin-bottom:10px;border-left:3px solid var(--gold);font-size:0.79rem;color:var(--text-dim);line-height:1.65"><strong style="color:var(--gold);font-family:'Cormorant Garamond',serif;font-size:0.95rem;display:block;margin-bottom:4px">✦ ${guide.title}</strong>${guide.guidance}<div style="margin-top:8px;font-size:0.76rem;color:var(--green);border-left:2px solid var(--green);padding-left:9px"><strong style="display:block;margin-bottom:2px;font-family:'Cormorant Garamond',serif">Today's Action</strong>${guide.action}</div></div>` : ''}
     ${event && !guide ? `<div style="background:var(--gold-bg);border-radius:9px;padding:11px 14px;margin-bottom:10px;border-left:3px solid var(--gold);font-size:0.79rem;color:var(--text-dim);line-height:1.65"><strong style="color:var(--gold);font-family:'Cormorant Garamond',serif;font-size:0.95rem;display:block;margin-bottom:4px">✦ ${event.title}</strong>${event.guidance}</div>` : ''}
+    ${rhythmCardHTML(todayStr,false)}
+    ${planNoteHTML(todayStr)}
     ${todayNakshatraHTML(todayStr)}
     <div class="tc-label">Your anchors <span>tap to learn</span></div>
     <div class="today-stat-strip">
@@ -2431,11 +2696,13 @@ function buildMonthHTML(m) {
   <div class="month-theme">${m.theme}</div>
   <div class="month-mantra">${m.mantra}</div>
 </div>
+${monthSeasonHTML(m.id)}
 <div class="go-deeper-toggle" onclick="toggleDeeper(this)"><span class="arrow">▸</span> This month's key transits, at a glance</div>
 <div class="go-deeper-body"><div class="month-glance">${glanceItems}</div></div>
 <div class="mg-h">✦ Your Calendar</div>
 <div class="mg-sub">tap any day for your reading, prompt + notes</div>
 ${cal}
+${rhythmLegendHTML()}
 <div class="mg-h">✦ The Energy This Month</div>
 <div class="overview-grid">
   <div class="ov-card"><h4>Vedic (Jyotish) Overview</h4><p>${m.vedic.overview}</p>
@@ -2491,7 +2758,9 @@ function buildCal(y,mo) {
     const moodDot = moodScore ? `<div class="mood-dot-cal" style="background:${getMoodColor(moodScore)}"></div>` : '';
     const moonD = getMoonData(ds);
     const moonMini = moonD ? `<div class="moon-phase-mini">${moonD.emoji}</div>` : '';
-    h+=`<div class="${cls}" ${todayId} id="cell-${ds}" onclick="openDayModal('${ds}')"><div class="num">${d}</div>${moonMini}${evLabel}${dot}${noteDot}${moodDot}</div>`;
+    const rw = rhythmFor(ds,'moon');
+    const elBar = rw ? `<div class="el-bar" style="background:${rw.r.color}" title="${rw.element} window"></div>` : '';
+    h+=`<div class="${cls}" ${todayId} id="cell-${ds}" onclick="openDayModal('${ds}')"><div class="num">${d}</div>${moonMini}${evLabel}${dot}${noteDot}${moodDot}${elBar}</div>`;
   }
   h+='</div>';
   return h;
@@ -2748,7 +3017,9 @@ function openDayModal(ds){
     </h3>
     ${!isBirthday?`<div class="modal-date-str" style="color:${pd.color};margin-bottom:8px">${pd.name}</div>`:'<div class="modal-date-str" style="text-align:center;margin-bottom:12px">'+fmt+'</div>'}
     ${moonHtml}
+    ${isBirthday?'':rhythmCardHTML(ds,false)}
     ${eventHtml}
+    ${planNoteHTML(ds)}
     ${dailySection}
     ${hdHtml}
     ${countdownHtml}
@@ -2933,6 +3204,17 @@ function buildLivingChartHTML(){
     <p style="font-size:0.8rem;color:var(--text-light);line-height:1.8;margin-bottom:16px;">Your natal chart is fixed. This page isn't — it reads real, computed planetary positions against your chart every day, so what you see here is what's actually activating right now, not a static snapshot.</p>
 
     ${pr ? renderMoonTeaserHTML(pr,'livingChartDeeperToggle') : ''}
+    ${rhythmCardHTML(todayStr,true)}
+    ${planNoteHTML(todayStr)}
+
+    <div class="glyph-divider">✦ · ✦ · ✦</div>
+    ${livingRhythmsHTML()}
+
+    <div class="glyph-divider">✦ · ✦ · ✦</div>
+    ${winterPlanHTML()}
+
+    <div class="glyph-divider">✦ · ✦ · ✦</div>
+    ${chartGuideHTML()}
 
     <div class="glyph-divider">✦ · ✦ · ✦</div>
 
