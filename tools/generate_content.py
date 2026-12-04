@@ -186,6 +186,10 @@ def build_key_dates():
         'house': 'Born October 17, 2000 · 3:12 PM · Afton, Wyoming',
         'guidance': 'You were born in the mountain air of Wyoming on a crisp October afternoon — 3:12 PM, Afton — and you arrive at 26 as a Capricorn Rising with Uttara Ashadha on your Ascendant. Uttara Ashadha is the nakshatra of final victory — the one who endures, who builds things that last, who does not quit before the real reward arrives.',
         'action': 'Write a letter to yourself today — not about what you want to build, but about who you already are right now. Seal it. Open it next October.'}
+    out['2027-10-17'] = {'type': 'birthday', 'title': 'Happy 27th Birthday, Maddie ✦',
+        'house': 'Born October 17, 2000 · 3:12 PM · Afton, Wyoming',
+        'guidance': 'Twenty-seven, and the first full year of your Personal Year 2 is closing: a year about partnership, patience, and letting things grow instead of forcing them. Uttara Ashadha on your Ascendant still asks the same thing it always has: endure, build what lasts, and claim the victory that arrives late but stays.',
+        'action': 'Open the letter you sealed last October. Then write the next one: who are you now, and what did this year prove you can build?'}
     return out
 
 

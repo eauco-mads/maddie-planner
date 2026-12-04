@@ -19,7 +19,8 @@ with open('data/key_dates.js') as f:
     pass  # key dates already regenerated separately; this pulls straight from EPH
 
 MONTH_IDS = ['2026-06','2026-07','2026-08','2026-09','2026-10','2026-11','2026-12',
-             '2027-01','2027-02','2027-03','2027-04','2027-05','2027-06','2027-07']
+             '2027-01','2027-02','2027-03','2027-04','2027-05','2027-06','2027-07',
+             '2027-08','2027-09','2027-10','2027-11','2027-12']
 MONTH_NAMES = {'06':'June','07':'July','08':'August','09':'September','10':'October',
                '11':'November','12':'December','01':'January','02':'February','03':'March','04':'April','05':'May'}
 

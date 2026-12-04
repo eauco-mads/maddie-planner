@@ -341,7 +341,7 @@ def vimshottari_dasha(natal_jd, natal_moon_lon, span_start_jd, span_end_jd):
 
 def main():
     start_jd = swe.julday(2026, 5, 25)
-    end_jd = swe.julday(2027, 8, 5)
+    end_jd = swe.julday(2028, 1, 5)
 
     daily = {}
     jd = start_jd

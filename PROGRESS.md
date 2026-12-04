@@ -1,7 +1,19 @@
 # ✦ EAUCO Planner Business — Progress Tracker
 
-> **Last updated:** July 10, 2026  
+> **Last updated:** December 4, 2026  
 > Update this file every session. GitHub renders checkboxes — click them directly on GitHub to mark things done.
+
+---
+
+## ✅ Phase 0.6 — Four Rhythms + Chart Guide + Rolling 12 Months
+> **Completed:** December 4, 2026 (branch `planner-rhythms`)
+
+- [x] **Four Rhythms engine** — houses grouped by element (Fire/Dharma 1·5·9, Earth/Artha 2·6·10, Air/Kama 3·7·11, Water/Moksha 4·8·12). Daily window = Moon's whole-sign house, season = Sun's. Shown as calendar bars + legend, Today card, day popup, and an extra daily practice. All computed from `EPHEMERIS.daily`, no new data.
+- [x] **Month pages** — Sun season strip + Personal Year / Personal Month (Life Path 11)
+- [x] **Living Chart** — Four Rhythms, this week's windows, year in seasons, Winter Plan timeline, aspects translated to Vedic houses, elements, Life Path 11, mantra
+- [x] **Plan notes** — `PLAN_NOTES` (dated) + `PLAN_RANGES` (Mars Rx, Mercury Rx, Fire launch window) for Dec 2026 – Apr 2027, shown on the day popup + Today card
+- [x] **Rolling range to Dec 2027** — ephemeris regenerated to 2028-01-05 (old range verified identical), KEY_DATES regenerated (+ 27th birthday), Aug–Dec 2027 month pages written, sidebar Antardasha switches to Jupiter–Mercury on Jul 26 2027
+- Note: `tools/splice_content.py` is stale (MONTHS is now pretty-printed JSON). Splice KEY_DATES by regex and edit MONTHS as JSON instead.
 
 ---
 
